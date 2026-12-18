@@ -1,0 +1,22 @@
+# compilação
+*.asi
+*.obj
+*.exp
+*.lib
+!SDK/lib/ViceHook.lib
+!sdk/vicehook/lib/ViceHook.lib
+*.pdb
+*.ilk
+build/
+dist/
+# logs e arquivos do jogo (não vão para o repositório)
+*.log
+*.rpf
+*.zdd
+*.ytd
+*.vian
+font.ttf
+logos/
+__pycache__/
+*.pyc
+*.bak*

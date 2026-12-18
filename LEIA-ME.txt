@@ -1,0 +1,17 @@
+ÍCONES - addon do Buzzacaro Menu para GTA VI (Xbox 1.0.2.1, Vodka + ViceHook)
+Homem-Aranha com teia e física de verdade, e outros personagens icônicos, no GTA VI.
+
+PRECISA DE
+- GTA VI 1.0.2.1 no PC com Vodka
+- ViceHook (ViceHook.dll na pasta mods)
+- Buzzacaro Menu (Kerosene.asi na pasta mods): https://github.com/Buzzacar0/buzzacaro-menu
+
+INSTALAR
+1. Copie Icones.asi para a pasta mods do jogo, ao lado do Kerosene.asi.
+2. Abra o jogo (ou aperte Insert com ele aberto). Menu: F4 > Addons.
+
+OPCIONAL: pasta Icones_Anims ao lado do Icones.asi com as animacoes .vian (geradas por voce;
+nao vem no zip). Modelos dos personagens: gere os seus com as ferramentas peds-novos e animacoes.
+
+Teclas, opcoes e creditos: https://github.com/Buzzacar0/icones
+Problemas: veja o ViceHook.log na pasta mods.
